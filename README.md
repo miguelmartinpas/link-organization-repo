@@ -1,3 +1,46 @@
+# Overview
+
+NX configurando comandos
+
+7743  npx create-nx-workspace@latest link-organization-repo
+ 7744  cd link-organization-repo
+ 7745  ls
+ 7746  npm i @nx/node -D
+ 7747  npx nx generate @nx/node:app apps/link-organization-backend --framework=express
+ 7748  npx nx serve link-organization-backend
+ 7749  npm i @nx/react -D
+ 7750  npx nx generate @nx/react:lib packages/shared-ui --style=css
+ 7751  npx nx generate @nx/react:app apps/link-organization-app --style=css
+ 7752  nx serve link-organization-app
+ 7753  npx nx serve link-organization-app
+ 7754  trae .
+ 7755  npx nx serve link-organization-app
+ 7756  npx nx serve link-organization-backend
+
+
+8874  cd projects/mapal/link-organization-repo
+ 8875  npm install pg
+ 8876  npm i --save-dev @types/pg
+ 8877  npm u --save-dev @types/pg
+ 8878  npm uninstall @types/pg
+ 8879  npm uninstall pg
+ 8880  npm install
+ 8881  npm ci
+ 8882  npm uninstall @types/express express
+ 8883  npm install
+
+
+ 8907  cd projects/mapal/link-organization-repo
+ 8908  git st
+ 8909  history | grep nx
+ 8910  npm run start:backend
+ 8911  npm install tsconfig-paths --save
+ 8912  npm uninstall tsconfig-paths --save
+ 8913  npm install module-alias
+ 8914  npm run start:backend
+ 8915  pnpm run dev
+ 8916  pnpm run coverage
+
 # LinkOrganizationRepo
 
 <a alt="Nx logo" href="https://nx.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.png" width="45"></a>
